@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel del Estudiante</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container" style="max-width: 1200px;">
+        <div class="header">
+            <h1>📖 Mis Tareas</h1>
+            <div class="user-info">
+                <span id="nombre-usuario"></span>
+                <button class="btn-logout" onclick="cerrarSesion()">Cerrar Sesión</button>
+            </div>
+        </div>
+        
+        <div class="tareas-container">
+            <h2>Tareas Pendientes</h2>
+            <div id="tareas-lista"></div>
+        </div>
+    </div>
+    
+    <script src="../js/api.js"></script>
+    <script src="../js/estudiante.js"></script>
+</body>
+</html>
